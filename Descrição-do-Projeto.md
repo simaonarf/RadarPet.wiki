@@ -1,4 +1,4 @@
-## Descrição
+# Descrição
 
 ### Tema do Sistema
 

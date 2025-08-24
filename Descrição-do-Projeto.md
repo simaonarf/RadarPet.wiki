@@ -1,6 +1,6 @@
 # Descrição
 
-### Tema do Sistema
+### Tema do Sistema 
 
 Atualmente, muitos tutores recorrem às redes sociais para divulgar o desaparecimento de seus animais de estimação. Apesar de úteis, essas plataformas são limitadas e desorganizadas, já que não foram criadas com esse propósito específico.
 
@@ -20,7 +20,7 @@ O **RadarPet** oferece um conjunto de funcionalidades que facilita o registro e 
 
 - **Registrar pet encontrado.**
 
-- **Comunicação entre os usuários:** canal seguro e interativo
+- **Comunicação entre os usuários:**
 - **Mapa interativo:** visualizar em mapa os locais de desaparecimento ou onde pets foram encontrados
 
 ##### Registrar pet desaparecido:

@@ -52,7 +52,6 @@ O benefício esperado no dia a dia é:
 
 - Otimização do tempo e da eficiência na busca por animais desaparecidos
 - Fortalecimento da interação entre a comunidade
-- Criação de uma rede de apoio confiável
 - Contribuição para o bem-estar dos pets e para a tranquilidade emocional dos tutores
 
 ---

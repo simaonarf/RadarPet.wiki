@@ -18,6 +18,11 @@ O **RadarPet** oferece um conjunto de funcionalidades que facilita o registro e 
 
 - **Cadastro e login do usuário**
 
+- Registrar pet encontrado.
+
+- **Comunicação entre os usuários:** canal seguro e interativo
+- **Mapa interativo:** visualizar em mapa os locais de desaparecimento ou onde pets foram encontrados
+
 ##### Registrar pet desaparecido:
 
 - Adicionar descrição (nome, idade, raça, cor etc.)
@@ -26,10 +31,6 @@ O **RadarPet** oferece um conjunto de funcionalidades que facilita o registro e 
 - Adicionar fotos
 - Adicionar comentários
 
-- Registrar pet encontrado.
-
-- **Comunicação entre os usuários:** canal seguro e interativo
-- **Mapa interativo:** visualizar em mapa os locais de desaparecimento ou onde pets foram encontrados
 
 #### Funcionalidades para Administradores
 

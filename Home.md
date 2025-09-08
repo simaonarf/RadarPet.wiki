@@ -2,6 +2,6 @@ Welcome to the **RadarPet** wiki!
 
 1. [Descrição](https://github.com/simaonarf/RadarPet/wiki/Descri%C3%A7%C3%A3o-do-Projeto)
 
-2. [Diagrama de Atividades](https://github.com/simaonarf/RadarPet/wiki/Diagrama-de-Atividades)
+2. [Diagrama de Atividades](https://github.com/simaonarf/RadarPet/wiki/2.Diagrama-de-Atividades)
 
 [Mantenedores](https://github.com/simaonarf/RadarPet/wiki/Mantenedores)

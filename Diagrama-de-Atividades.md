@@ -1,15 +1,14 @@
+## **Cadastro de pet desaparecido**
 
 
-![petdesaparecido](https://github.com/user-attachments/assets/9d06da71-add8-4abb-8d78-5fed91403845)
+<img width="2000" height="621" alt="petdesaparecido" src="https://github.com/user-attachments/assets/d6411d8a-b0cc-43fc-ae62-819da5cf82c4" />
 
 
+## **Contato entre encontrador e tutor**
 
 
+<img width="2000" height="491" alt="contato" src="https://github.com/user-attachments/assets/dacce708-f4b2-4540-9b7b-698180aee09b" />
 
-<img width="1641" height="551" alt="cadastrarpetencontrado" src="https://github.com/user-attachments/assets/9fdd91f6-efbc-4d16-9fdf-166703818d0d" />
+## **Cadastro de pet encontrado**
 
-
-
-
-<img width="1281" height="521" alt="contato" src="https://github.com/user-attachments/assets/e7469cb2-3d5f-4dd0-8884-d0c89935ff08" />
-
+<img width="1641" height="521" alt="cadastrarpetencontrado" src="https://github.com/user-attachments/assets/cb30cdb6-fcae-4f7f-ae73-30e3e4e9de2b" />

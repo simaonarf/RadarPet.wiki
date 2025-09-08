@@ -1,5 +1,3 @@
-# Mantenedores
-
 | Nome             | GitHub                                   | 
 |------------------|-------------------------------------------|
 | Franciel Almeida Simão    | [@simaonarf](https://github.com/simaonarf) | 

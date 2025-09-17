@@ -1,4 +1,4 @@
-## # Welcome to the **RadarPet** wiki! 🐶🌐
+## Welcome to the **RadarPet** wiki! 🐶🌐
 
 1. [Descrição](https://github.com/simaonarf/RadarPet/wiki/1.-Descri%C3%A7%C3%A3o-do-Projeto)
 

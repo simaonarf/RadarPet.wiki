@@ -6,4 +6,4 @@
 
 03. [Modelagem do Bando de Dados](https://github.com/simaonarf/RadarPet/wiki/03.-Modelagem-do-Banco-de-Dados)
 
-[Mantenedores](https://github.com/simaonarf/RadarPet/wiki/Mantenedores)
+09. [Mantenedores](https://github.com/simaonarf/RadarPet/wiki/Mantenedores)

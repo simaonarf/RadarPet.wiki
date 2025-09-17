@@ -4,6 +4,6 @@
 
 02. [Diagrama de Atividades](https://github.com/simaonarf/RadarPet/wiki/2.-Diagrama-de-Atividades)
 
-2. [Diagrama de Atividades](https://github.com/simaonarf/RadarPet/wiki/2.-Diagrama-de-Atividades)
+03. [Modelagem do Bando de Dados](https://github.com/simaonarf/RadarPet/wiki/03.-Modelagem-do-Banco-de-Dados)
 
 [Mantenedores](https://github.com/simaonarf/RadarPet/wiki/Mantenedores)

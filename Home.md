@@ -6,6 +6,6 @@
 
 03. [Modelagem do Bando de Dados](https://github.com/simaonarf/RadarPet/wiki/03.-Modelagem-do-Banco-de-Dados)
 
-04. [Mantenedores](https://github.com/simaonarf/RadarPet/wiki/04.Autenticação-e-área-restrita)
+04. [Autenticação e área restrita](https://github.com/simaonarf/RadarPet/wiki/04.Autenticação-e-área-restrita)
 
 09. [Mantenedores](https://github.com/simaonarf/RadarPet/wiki/09.-Mantenedores)

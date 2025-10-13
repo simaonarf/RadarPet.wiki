@@ -13,7 +13,7 @@
 
 * Testes das funcionalidades implementadas
 
-Dados do Usuário:
+## **Dados do Usuário:**
 
 Para os dados de usuários foi criado um populate, neste populate é criado dois usuários, um usuário comum e um administrador.
 

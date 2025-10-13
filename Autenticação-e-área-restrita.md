@@ -48,7 +48,9 @@ Senha: admin123
 
 ## **Testes**
 
-Para rodar os testes digite no terminal:
+Para rodar os testes:
+```bash
 
 docker compose run --rm php ./vendor/bin/phpunit tests --color
+``
 

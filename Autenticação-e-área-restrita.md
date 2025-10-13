@@ -53,4 +53,3 @@ Para rodar os testes:
 
 docker compose run --rm php ./vendor/bin/phpunit tests --color
 ``
-

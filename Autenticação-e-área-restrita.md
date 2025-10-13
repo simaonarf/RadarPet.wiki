@@ -28,12 +28,20 @@ Para popular o banco de dados execute os seguintes comandos:
 
 
 ## **Dados de Login Usuário**
+```bash
 Login: user@demo.com
+```
+```bash
 Senha: user123
+``
 
 ## **Dados de Login Administrador**
+```bash
 Login: admin@demo.com
+``
+```bash
 Senha: admin123
+``
 
 
 ## **Testes**

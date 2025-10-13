@@ -51,5 +51,5 @@ Senha: admin123
 Para rodar os testes:
 ```bash
 
-docker compose run --rm php ./vendor/bin/phpunit tests --color
+./run test  
 ``

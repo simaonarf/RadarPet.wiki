@@ -23,7 +23,7 @@ Para popular o banco de dados execute os seguintes comandos:
 ```bash
 ./run db:reset
 ./run db:populate
-
+```
 
 
 

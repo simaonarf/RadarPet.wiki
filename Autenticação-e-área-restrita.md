@@ -1,5 +1,5 @@
 ## **Vídeo**
-https://youtu.be/RliMsceWR6Q
+
 
 ## **Sobre**
 
@@ -20,11 +20,9 @@ Para os dados de usuários foi criado um populate, neste populate é criado dois
 
 Para popular o banco de dados execute os seguintes comandos:
 
-
-./run db:reset 
-
+```bash
+./run db:reset
 ./run db:populate
-
 
 
 

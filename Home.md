@@ -2,7 +2,7 @@
 
 01. [Descrição](https://github.com/simaonarf/RadarPet/wiki/01.-Descri%C3%A7%C3%A3o-do-Projeto)
 
-02. [Diagrama de Atividades](https://github.com/simaonarf/RadarPet/wiki/02.-Diagrama-de-Atividades)
+02. [Diagrama de Atividades](https://github.com/simaonarf/RadarPet/wiki/2.-Diagrama-de-Atividades)
 
 03. [Modelagem do Bando de Dados](https://github.com/simaonarf/RadarPet/wiki/03.-Modelagem-do-Banco-de-Dados)
 

@@ -6,7 +6,7 @@
 
 03. [Modelagem do Bando de Dados](https://github.com/simaonarf/RadarPet/wiki/03.-Modelagem-do-Banco-de-Dados)
 
-4.1 [Autenticação e área restrita](https://github.com/simaonarf/RadarPet/wiki/4.1-Autenticação-e-área-restrita)
+4.1 [Autenticação e área restrita](https://github.com/simaonarf/RadarPet/wiki/4.1-%E2%80%90-Autentica%C3%A7%C3%A3o-e-%C3%A1rea-restrita)
 
 4.2 [CRUD](https://github.com/simaonarf/RadarPet/wiki/4.2-%E2%80%90-CRUD)
 

@@ -12,4 +12,6 @@
 
 4.4 [NxN](https://github.com/simaonarf/RadarPet/wiki/4.4-NxN)
 
+4.5 [Ajax](https://github.com/simaonarf/RadarPet/wiki/4.5-Ajax)
+
 09. [Mantenedores](https://github.com/simaonarf/RadarPet/wiki/9.-Mantenedores)
